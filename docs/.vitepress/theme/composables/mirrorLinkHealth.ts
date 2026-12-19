@@ -90,8 +90,8 @@ export function virusTotalLookupUrl(url: string): string {
 export function getAlternateMirrorInfo(
   currentUrl?: string
 ): { label: string; shortLabel: string; targetUrl: string } {
-  const githubBase = 'https://dreamtelnew-crypto.github.io/fmhy-live'
-  const vercelBase = 'https://fmhy-live.vercel.app'
+  const githubBase = 'https://dreamtelnew-crypto.github.io/fmhy-mirror'
+  const vercelBase = 'https://fmhy-mirror.vercel.app'
   const href =
     currentUrl ??
     (typeof window !== 'undefined' ? window.location.href : `${githubBase}/`)
@@ -99,8 +99,8 @@ export function getAlternateMirrorInfo(
   try {
     const parsed = new URL(href)
     const isGithub = parsed.hostname.endsWith('github.io')
-    const stripRepoPrefix = parsed.pathname.startsWith('/fmhy-live')
-      ? parsed.pathname.slice('/fmhy-live'.length) || '/'
+    const stripRepoPrefix = parsed.pathname.startsWith('/fmhy-mirror')
+      ? parsed.pathname.slice('/fmhy-mirror'.length) || '/'
       : parsed.pathname || '/'
 
     if (isGithub) {

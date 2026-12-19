@@ -120,7 +120,7 @@ describe('mirror custom pages and config invariants', () => {
   })
 
   test('encodes QR matrices with intact finders, timing lines, and format copies', () => {
-    const shortQr = generateQrMatrix('https://dreamtelnew-crypto.github.io/fmhy-live/')
+    const shortQr = generateQrMatrix('https://dreamtelnew-crypto.github.io/fmhy-mirror/')
     assert.ok(shortQr)
     assert.equal(shortQr.size, shortQr.version * 4 + 17)
     // Dark module & finder centers
@@ -146,7 +146,7 @@ describe('mirror custom pages and config invariants', () => {
       )
     }
 
-    const longPayload = `https://dreamtelnew-crypto.github.io/fmhy-live/my-vault#sync=${'a'.repeat(420)}`
+    const longPayload = `https://dreamtelnew-crypto.github.io/fmhy-mirror/my-vault#sync=${'a'.repeat(420)}`
     const svg = generateQrSvg(longPayload)
     assert.ok(svg && svg.startsWith('<svg') && svg.includes('<path'))
   })

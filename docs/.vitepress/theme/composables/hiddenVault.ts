@@ -29,7 +29,7 @@ const KEY_REPO = 'fmhy_hidden_vault_repo'
 const KEY_TOKEN = 'fmhy_hidden_vault_token'
 
 export const DEFAULT_VAULT_PASSCODE = 'Vault18+!'
-export const DEFAULT_FMHY_REPO = 'dreamtelnew-crypto/fmhy-live'
+export const DEFAULT_FMHY_REPO = 'dreamtelnew-crypto/fmhy-mirror'
 
 export const isHiddenVaultOpen = ref(false)
 const localLinks = ref<VaultLinkItem[]>([])

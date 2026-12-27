@@ -1,8 +1,18 @@
 {
-  "checkedAt": "2026-12-20T11:22:10.549Z",
+  "checkedAt": "2026-12-27T12:19:56.243Z",
   "checkedCount": 120,
   "flagged": {
+    "https://shuttletv.me/": {
+      "status": "warn",
+      "code": 403,
+      "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
+    },
     "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/index": {
+      "status": "warn",
+      "code": 403,
+      "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
+    },
+    "https://www.reddit.com/r/FlyStream/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
@@ -22,12 +32,7 @@
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://www.reddit.com/r/FlyStream/": {
-      "status": "warn",
-      "code": 403,
-      "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
-    },
-    "https://shuttletv.me/": {
+    "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
@@ -47,12 +52,12 @@
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://beta.way2movies.live/": {
+    "https://way2movies.live/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://way2movies.live/": {
+    "https://beta.way2movies.live/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
@@ -62,27 +67,12 @@
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://toflix.co/": {
-      "status": "down",
-      "code": 526,
-      "reason": "HTTP 526"
-    },
-    "https://www.rivestream.app/": {
-      "status": "warn",
-      "code": 403,
-      "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
-    },
-    "https://rivestream.st/": {
-      "status": "warn",
-      "code": 403,
-      "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
-    },
     "https://chillflix.lol/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://rivestream.pro/": {
+    "https://www.rivestream.app/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
@@ -92,22 +82,27 @@
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks": {
+    "https://rivestream.st/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://lightflix.app/": {
+    "https://rivestream.pro/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://afterdusk.app/": {
+    "https://cinemaos.live/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
     },
-    "https://movienig.ht/": {
+    "https://cinemaos.tech/": {
+      "status": "warn",
+      "code": 403,
+      "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
+    },
+    "https://cinemaos.me/": {
       "status": "warn",
       "code": 403,
       "reason": "HTTP 403 (Cloudflare/rate-limit possible)"
